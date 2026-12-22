@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">test</string>
+    <string name="first_name_hint">First Name</string>
+    <string name="last_name_hint">Last Name</string>
+    <string name="address_hint">Address</string>
+    <string name="country_hint">Country</string>
+    <string name="apply">Apply</string>
+    <string name="information">information</string>
+    <string name="user_summary">Your name is %1$s and you live here %2$s</string>
+    <string name="initial_count">0</string>
+    <string name="counter_value">%1$d</string>
+
+
+</resources>
