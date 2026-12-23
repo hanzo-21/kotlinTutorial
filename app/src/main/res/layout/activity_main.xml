@@ -72,18 +72,18 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/information"
-        app:layout_constraintBottom_toTopOf="@+id/guideline50"
+        app:layout_constraintBottom_toTopOf="@+id/guideline25"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/etCountry" />
 
     <androidx.constraintlayout.widget.Guideline
-        android:id="@+id/guideline50"
+        android:id="@+id/guideline25"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        app:layout_constraintGuide_percent="0.5" />
+        app:layout_constraintGuide_percent="0.25" />
 
     <TextView
         android:id="@+id/tvNumber"
@@ -95,7 +95,7 @@
         app:layout_constraintEnd_toStartOf="@+id/btnDecrement"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toEndOf="@+id/btnIncrement"
-        app:layout_constraintTop_toTopOf="@+id/guideline50" />
+        app:layout_constraintTop_toTopOf="@+id/guideline25" />
 
     <Button
         android:id="@+id/btnIncrement"
@@ -106,7 +106,7 @@
         app:layout_constraintEnd_toStartOf="@+id/tvNumber"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/guideline50" />
+        app:layout_constraintTop_toTopOf="@+id/guideline25" />
 
     <Button
         android:id="@+id/btnDecrement"
@@ -117,14 +117,14 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toEndOf="@+id/tvNumber"
-        app:layout_constraintTop_toTopOf="@+id/guideline50" />
+        app:layout_constraintTop_toTopOf="@+id/guideline25" />
 
     <androidx.constraintlayout.widget.Guideline
-        android:id="@+id/guideline75"
+        android:id="@+id/guideline50"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        app:layout_constraintGuide_percent="0.75" />
+        app:layout_constraintGuide_percent="0.50" />
 
     <EditText
         android:id="@+id/etInputNumber"
@@ -135,7 +135,7 @@
         android:hint="@string/input_number_hint"
         android:inputType="number"
         android:maxLength="2"
-        app:layout_constraintBottom_toTopOf="@+id/guideline75"
+        app:layout_constraintBottom_toTopOf="@+id/guideline50"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent" />
@@ -148,7 +148,7 @@
         app:layout_constraintEnd_toStartOf="@+id/btnSub"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/guideline75" />
+        app:layout_constraintTop_toTopOf="@+id/guideline50" />
 
     <Button
         android:id="@+id/btnSub"
@@ -158,6 +158,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toEndOf="@+id/btnAdd"
-        app:layout_constraintTop_toTopOf="@+id/guideline75" />
+        app:layout_constraintTop_toTopOf="@+id/guideline50" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
