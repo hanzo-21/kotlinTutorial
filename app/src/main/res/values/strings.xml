@@ -9,6 +9,9 @@
     <string name="user_summary">Your name is %1$s and you live here %2$s</string>
     <string name="initial_count">0</string>
     <string name="counter_value">%1$d</string>
+    <string name="subtract">Subtract</string>
+    <string name="add">Add</string>
+    <string name="input_number_hint">67</string>
 
 
 </resources>

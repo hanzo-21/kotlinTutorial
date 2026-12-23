@@ -54,5 +54,25 @@ class MainActivity : AppCompatActivity() {
             tvNumber.text = getString(R.string.counter_value,nextNumber)
         }
 
+        val  btnAddition = findViewById<Button>(R.id.btnAdd)
+        val etInputNumber = findViewById<EditText>(R.id.etInputNumber)
+
+        btnAddition.setOnClickListener {
+            val currentNumber = tvNumber.text.toString().trim().toIntOrNull() ?: 0
+            val inputNumber = etInputNumber.text.toString().trim().toIntOrNull() ?: 0
+            val sum = currentNumber + inputNumber
+
+            tvNumber.text = getString(R.string.counter_value,sum)
+        }
+
+        val btnSubtraction  =  findViewById<Button>(R.id.btnSub)
+        btnSubtraction.setOnClickListener {
+            val currentNumber = tvNumber.text.toString().trim().toIntOrNull() ?: 0
+            val inputNumber = etInputNumber.text.toString().trim().toIntOrNull() ?: 0
+            val difference = currentNumber - inputNumber
+
+            tvNumber.text = getString(R.string.counter_value,difference)
+        }
+
     }
 }
