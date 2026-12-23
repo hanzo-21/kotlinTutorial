@@ -1,6 +1,6 @@
 package com.example.test
 
-import android.annotation.SuppressLint
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -10,6 +10,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.test.data.Person
 
 
 class MainActivity : AppCompatActivity() {
@@ -28,14 +29,15 @@ class MainActivity : AppCompatActivity() {
         btnApply.setOnClickListener {
             val firstName = findViewById<EditText>(R.id.etFirstName).text.toString().trim()
             val lastName = findViewById<EditText>(R.id.etLastName).text.toString().trim()
-            val address = findViewById<EditText>(R.id.etAddress).text.toString().trim()
+            val city = findViewById<EditText>(R.id.etCity).text.toString().trim()
             val country = findViewById<EditText>(R.id.etCountry).text.toString().trim()
+            val age = findViewById<EditText>(R.id.etAge).text.toString().trim().toIntOrNull() ?: 0
+            val person = Person(firstName, lastName, city, country, age)
 
-            val fullName = listOf(firstName, lastName).filter { it.isNotEmpty() }.joinToString(" ")
-            val location = listOf(address, country).filter { it.isNotEmpty() }.joinToString(", ")
-
-            val tvInformation = findViewById<TextView>(R.id.tvInformation)
-            tvInformation.text = getString(R.string.user_summary, fullName, location)
+            Intent(this, MainActivity2::class.java).also {
+                it.putExtra("personData", person)
+                startActivity(it)
+            }
         }
 
 
@@ -75,6 +77,13 @@ class MainActivity : AppCompatActivity() {
 
             tvNumber.text = getString(R.string.counter_value,difference)
             Toast.makeText(this, "subtracted Successfully", Toast.LENGTH_LONG).show()
+        }
+
+        val btnActivity2 = findViewById<Button>(R.id.btnActivity2)
+        btnActivity2.setOnClickListener {
+            Intent(this, MainActivity2::class.java).also {
+                startActivity(it)
+            }
         }
 
     }
