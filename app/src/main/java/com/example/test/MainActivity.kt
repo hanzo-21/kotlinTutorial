@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -63,6 +64,7 @@ class MainActivity : AppCompatActivity() {
             val sum = currentNumber + inputNumber
 
             tvNumber.text = getString(R.string.counter_value,sum)
+            Toast.makeText(this, "added Successfully", Toast.LENGTH_LONG).show()
         }
 
         val btnSubtraction  =  findViewById<Button>(R.id.btnSub)
@@ -72,6 +74,7 @@ class MainActivity : AppCompatActivity() {
             val difference = currentNumber - inputNumber
 
             tvNumber.text = getString(R.string.counter_value,difference)
+            Toast.makeText(this, "subtracted Successfully", Toast.LENGTH_LONG).show()
         }
 
     }
