@@ -2,16 +2,21 @@
     <string name="app_name">test</string>
     <string name="first_name_hint">First Name</string>
     <string name="last_name_hint">Last Name</string>
-    <string name="address_hint">Address</string>
+    <string name="city_hint">City</string>
     <string name="country_hint">Country</string>
     <string name="apply">Apply</string>
     <string name="information">information</string>
-    <string name="user_summary">Your name is %1$s and you live here %2$s</string>
+    <string name="user_summary">Your name is %1$s. You live here %2$s. Your age is %3$d</string>
     <string name="initial_count">0</string>
     <string name="counter_value">%1$d</string>
     <string name="subtract">Subtract</string>
     <string name="add">Add</string>
     <string name="input_number_hint">67</string>
+    <string name="text_2">this is view 2</string>
+    <string name="back_button">back</string>
+    <string name="_1plus">+1</string>
+    <string name="_1minus">-1</string>
+    <string name="act_2">act 2</string>
 
 
 </resources>
